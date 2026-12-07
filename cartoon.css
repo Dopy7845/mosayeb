@@ -1,0 +1,68 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    padding-right: 50px;
+}
+.navlink {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-family: Helvetica-Bold;
+    font-style: normal;
+   
+}
+
+
+
+@font-face {
+    font-family:Helvetica-Bold ;
+    src: url(fonts/Helvetica-Bold.ttf);
+}
+#home{
+    transition: 0.4s ease;
+    gap: 50px;
+}
+#home:hover{
+    transform:scale(1.1); rotate: 5deg;
+}
+#animation{
+    transition: 0.4s ease;
+}
+#animation:hover{
+    transform:scale(1.1); rotate: 5deg;
+}
+#favorite{
+    transition: 0.4s ease;
+    gap: 10px;
+}
+#favorite:hover{
+    transform:scale(1.1); rotate: 5deg;
+}
+body{}
+    
+a{
+    color: white;
+}
+#logo{
+    transition: 0.4s ease;
+}
+#logo:hover{
+    transform:scale(1.1);
+}
+.hero{
+    background-image: url(image/Futuristic\ Purple\ Wave\ Wallpaper.png);
+    min-height: 700px;
+    background-position: center;
+    background-size: cover;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+hr{
+    color: red;
+}
+
